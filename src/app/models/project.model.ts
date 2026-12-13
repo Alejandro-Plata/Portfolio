@@ -10,7 +10,7 @@ export interface Project {
 }
 
 const REPO = 'https://github.com/Alejandro-Plata/proyectos';
-const KAIRO_REPO = 'https://github.com/Alejandro-Plata/Anime-Tracker';
+const KAIRO_REPO = 'https://anime-watchtracker.vercel.app/';
 const RESERVAS_REPO = 'https://github.com/Alejandro-Plata/App-de-Reservas';
 
 export const PROJECTS: Project[] = [
